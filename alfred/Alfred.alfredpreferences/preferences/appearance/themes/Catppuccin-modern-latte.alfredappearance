@@ -1,0 +1,67 @@
+{
+  "alfredtheme": {
+    "result": {
+      "textSpacing": 4,
+      "subtext": {
+        "size": 11,
+        "colorSelected": "#6c6f85ff",
+        "font": "Atkinson Hyperlegible Next",
+        "color": "#5c5f77ff"
+      },
+      "shortcut": {
+        "size": 14,
+        "colorSelected": "#4c4f69ff",
+        "font": "Atkinson Hyperlegible Next",
+        "color": "#5c5f77ff"
+      },
+      "backgroundSelected": "#acb0beff",
+      "text": {
+        "size": 16,
+        "colorSelected": "#4c4f69ff",
+        "font": "Atkinson Hyperlegible Next",
+        "color": "#5c5f77ff"
+      },
+      "iconPaddingHorizontal": 5,
+      "roundness": 6,
+      "paddingVertical": 3,
+      "iconSize": 36
+    },
+    "search": {
+      "backgroundSelected": "#acb0beff",
+      "paddingHorizontal": 5,
+      "spacing": 7,
+      "text": {
+        "size": 33,
+        "colorSelected": "#4c4f69ff",
+        "font": "AtkinsonHyperlegibleNext-Light",
+        "color": "#4c4f69ff"
+      },
+      "background": "#dce0e8ff",
+      "roundness": 6,
+      "paddingVertical": 4
+    },
+    "window": {
+      "color": "#e6e9efCC",
+      "paddingHorizontal": 7,
+      "width": 580,
+      "borderPadding": 0,
+      "borderColor": "#dce0e8ff",
+      "blur": 0,
+      "roundness": 11,
+      "paddingVertical": 7
+    },
+    "visualEffectMode": 1,
+    "separator": {
+      "color": "#9ca0b0ff",
+      "thickness": 0
+    },
+    "scrollbar": {
+      "color": "#9ca0b0ff",
+      "thickness": 2
+    },
+    "name": "Catppuccin Modern - Latte",
+    "credit": "Catppuccin Org",
+    "themeuid": "theme.custom.88B69D4A-8A34-4E7D-B0B2-C6C3DB41EE7C",
+    "blurMode": 0
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "alfredsnippet": {
+    "snippet": "git checkout {cursor}",
+    "dontautoexpand": false,
+    "uid": "A723F6AD-AB1E-440A-982E-1F57BF471182",
+    "name": "git checkout",
+    "keyword": "gco"
+  }
+}

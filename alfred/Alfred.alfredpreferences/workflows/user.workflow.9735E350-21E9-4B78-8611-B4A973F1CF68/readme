@@ -1,0 +1,19 @@
+# App Hotkeys
+
+Launch or focus apps with Option hotkeys (migrated from Raycast).
+
+| Hotkey | App |
+| --- | --- |
+| ⌥P | Bitwarden |
+| ⌥C | Claude (also keyword `cl`) |
+| ⌥V | Cursor |
+| ⌥D | Discord |
+| ⌥A | Google Chrome |
+| ⌥G | Grok Bot |
+| ⌥I | iPhone Mirroring |
+| ⌥O | Obsidian |
+| ⌥T | Rex |
+| ⌥S | Spotify |
+| ⌥Z | Zen |
+
+Disable the matching hotkeys in Raycast (or quit Raycast) so they don't fight Alfred.

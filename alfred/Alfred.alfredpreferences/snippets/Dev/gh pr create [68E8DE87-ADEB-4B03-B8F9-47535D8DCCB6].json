@@ -1,0 +1,9 @@
+{
+  "alfredsnippet": {
+    "snippet": "gh pr create --fill",
+    "dontautoexpand": false,
+    "uid": "68E8DE87-ADEB-4B03-B8F9-47535D8DCCB6",
+    "name": "gh pr create",
+    "keyword": "gpr"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "alfredsnippet": {
+    "snippet": "{isodatetime}",
+    "dontautoexpand": false,
+    "uid": "2B043FF6-850F-4485-99A6-8CABB363BD0E",
+    "name": "Now (ISO datetime)",
+    "keyword": "now"
+  }
+}

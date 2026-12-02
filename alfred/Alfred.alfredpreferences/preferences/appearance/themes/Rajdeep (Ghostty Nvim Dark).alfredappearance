@@ -1,0 +1,68 @@
+{
+  "alfredtheme": {
+    "name": "Rajdeep (Ghostty Nvim Dark)",
+    "credit": "Matches Ghostty theme Nvim Dark and JetBrains Mono",
+    "appearanceMode": 0,
+    "blurMode": 0,
+    "visualEffectMode": 2,
+    "window": {
+      "color": "#14161BCC",
+      "borderColor": "#4F5258FF",
+      "borderPadding": 1,
+      "blur": 0,
+      "paddingHorizontal": 8,
+      "paddingVertical": 8,
+      "roundness": 12,
+      "width": 580
+    },
+    "search": {
+      "background": "#07080DFF",
+      "backgroundSelected": "#A6DBFFFF",
+      "paddingHorizontal": 6,
+      "paddingVertical": 6,
+      "roundness": 6,
+      "spacing": 6,
+      "text": {
+        "color": "#E0E2EAFF",
+        "colorSelected": "#14161BFF",
+        "font": "JetBrains Mono Light",
+        "size": 27
+      }
+    },
+    "result": {
+      "backgroundSelected": "#4F5258FF",
+      "iconPaddingHorizontal": 6,
+      "iconSize": 36,
+      "paddingVertical": 4,
+      "roundness": 6,
+      "textSpacing": 5,
+      "text": {
+        "color": "#E0E2EAFF",
+        "colorSelected": "#A6DBFFFF",
+        "font": "JetBrains Mono",
+        "size": 18
+      },
+      "subtext": {
+        "color": "#9B9EA4FF",
+        "colorSelected": "#EEF1F8FF",
+        "font": "JetBrains Mono",
+        "size": 11
+      },
+      "shortcut": {
+        "color": "#8CF8F7FF",
+        "colorSelected": "#A6DBFFFF",
+        "font": "JetBrains Mono",
+        "size": 14
+      }
+    },
+    "separator": {
+      "color": "#07080DFF",
+      "thickness": 1
+    },
+    "scrollbar": {
+      "color": "#4F5258FF",
+      "thickness": 4
+    },
+    "themeuid": "theme.custom.98720DEE-65C2-4967-B05F-7C4C8DA8E655"
+  }
+}

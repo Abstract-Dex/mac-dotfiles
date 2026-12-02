@@ -1,0 +1,9 @@
+{
+  "alfredsnippet": {
+    "snippet": "```\n{clipboard}\n{cursor}\n```",
+    "dontautoexpand": false,
+    "uid": "C472990E-D775-47A5-88E3-EFE0F2975CE6",
+    "name": "Code block from clipboard",
+    "keyword": "cb"
+  }
+}

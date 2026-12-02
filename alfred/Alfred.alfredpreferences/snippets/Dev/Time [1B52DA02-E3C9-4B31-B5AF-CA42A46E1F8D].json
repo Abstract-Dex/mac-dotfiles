@@ -1,0 +1,9 @@
+{
+  "alfredsnippet": {
+    "snippet": "{isodate:HH:mm}",
+    "dontautoexpand": false,
+    "uid": "1B52DA02-E3C9-4B31-B5AF-CA42A46E1F8D",
+    "name": "Time",
+    "keyword": "time"
+  }
+}

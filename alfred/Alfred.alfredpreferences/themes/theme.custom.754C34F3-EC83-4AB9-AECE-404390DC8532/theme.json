@@ -1,0 +1,68 @@
+{
+  "alfredtheme": {
+    "name": "Nord",
+    "credit": "Nord palette by Arctic Ice Studio (nordtheme.com)",
+    "themeuid": "theme.custom.754C34F3-EC83-4AB9-AECE-404390DC8532",
+    "appearanceMode": 0,
+    "blurMode": 0,
+    "visualEffectMode": 2,
+    "window": {
+      "color": "#2E3440CC",
+      "borderColor": "#4C566AFF",
+      "borderPadding": 1,
+      "blur": 0,
+      "paddingHorizontal": 8,
+      "paddingVertical": 8,
+      "roundness": 12,
+      "width": 580
+    },
+    "search": {
+      "background": "#3B4252FF",
+      "backgroundSelected": "#88C0D0FF",
+      "paddingHorizontal": 6,
+      "paddingVertical": 6,
+      "roundness": 6,
+      "spacing": 6,
+      "text": {
+        "color": "#ECEFF4FF",
+        "colorSelected": "#2E3440FF",
+        "font": "AtkinsonHyperlegibleNext-Light",
+        "size": 27
+      }
+    },
+    "result": {
+      "backgroundSelected": "#434C5EFF",
+      "iconPaddingHorizontal": 6,
+      "iconSize": 36,
+      "paddingVertical": 4,
+      "roundness": 6,
+      "textSpacing": 5,
+      "text": {
+        "color": "#D8DEE9FF",
+        "colorSelected": "#88C0D0FF",
+        "font": "Atkinson Hyperlegible Next",
+        "size": 18
+      },
+      "subtext": {
+        "color": "#D8DEE9B3",
+        "colorSelected": "#E5E9F0FF",
+        "font": "Atkinson Hyperlegible Next",
+        "size": 11
+      },
+      "shortcut": {
+        "color": "#81A1C1FF",
+        "colorSelected": "#88C0D0FF",
+        "font": "Atkinson Hyperlegible Next",
+        "size": 14
+      }
+    },
+    "separator": {
+      "color": "#3B4252FF",
+      "thickness": 1
+    },
+    "scrollbar": {
+      "color": "#4C566AFF",
+      "thickness": 4
+    }
+  }
+}

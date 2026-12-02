@@ -1,0 +1,6 @@
+#!/bin/zsh
+# Open a new Rex session running the given command and switch the Rex app to it.
+REX="$HOME/Library/Application Support/com.superlogical.rex/RexServer/Versions/Current/Rex Server.app/Contents/MacOS/rex"
+sid=$("$REX" new --keep-open --shell=none -c "$HOME" --json -- /bin/zsh -lic "$*" | /usr/bin/sed -n 's/.*"session_id": *"\([^"]*\)".*/\1/p' | head -1)
+[[ -n "$sid" ]] && cid=$("$REX" client ls 2>/dev/null | /usr/bin/awk '$0 ~ / app / {print $NF; exit}'); [[ -n "$cid" ]] && "$REX" do -C "$cid" session.select session_id="$sid" >/dev/null 2>&1
+open -a Rex

@@ -1,0 +1,68 @@
+{
+  "alfredtheme": {
+    "name": "One Dark",
+    "credit": "Atom One Dark palette (GitHub/Atom one-dark-syntax)",
+    "appearanceMode": 0,
+    "blurMode": 0,
+    "visualEffectMode": 2,
+    "window": {
+      "color": "#282C34CC",
+      "borderColor": "#3E4451FF",
+      "borderPadding": 1,
+      "blur": 0,
+      "paddingHorizontal": 8,
+      "paddingVertical": 8,
+      "roundness": 12,
+      "width": 580
+    },
+    "search": {
+      "background": "#21252BFF",
+      "backgroundSelected": "#61AFEFFF",
+      "paddingHorizontal": 6,
+      "paddingVertical": 6,
+      "roundness": 6,
+      "spacing": 6,
+      "text": {
+        "color": "#ABB2BFFF",
+        "colorSelected": "#282C34FF",
+        "font": "AtkinsonHyperlegibleNext-Light",
+        "size": 27
+      }
+    },
+    "result": {
+      "backgroundSelected": "#3E4451FF",
+      "iconPaddingHorizontal": 6,
+      "iconSize": 36,
+      "paddingVertical": 4,
+      "roundness": 6,
+      "textSpacing": 5,
+      "text": {
+        "color": "#ABB2BFFF",
+        "colorSelected": "#61AFEFFF",
+        "font": "Atkinson Hyperlegible Next",
+        "size": 18
+      },
+      "subtext": {
+        "color": "#5C6370FF",
+        "colorSelected": "#ABB2BFFF",
+        "font": "Atkinson Hyperlegible Next",
+        "size": 11
+      },
+      "shortcut": {
+        "color": "#56B6C2FF",
+        "colorSelected": "#61AFEFFF",
+        "font": "Atkinson Hyperlegible Next",
+        "size": 14
+      }
+    },
+    "separator": {
+      "color": "#21252BFF",
+      "thickness": 1
+    },
+    "scrollbar": {
+      "color": "#5C6370FF",
+      "thickness": 4
+    },
+    "themeuid": "theme.custom.6CC35A0C-446A-48AB-99ED-AD47636A71D1"
+  }
+}

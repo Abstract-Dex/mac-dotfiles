@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>customSites</key>
+	<dict>
+		<key>956B095E-7695-4DDF-AE8B-2848FFD3AFE6</key>
+		<dict>
+			<key>enabled</key>
+			<true/>
+			<key>keyword</key>
+			<string>pin</string>
+			<key>text</key>
+			<string>Search www.pinterest.com for '{query}'</string>
+			<key>url</key>
+			<string>http://www.pinterest.com/search/pins/?q={query}&amp;rs=direct_navigation</string>
+		</dict>
+		<key>AC2EA800-6894-492E-BA0A-EE3C9FD21610</key>
+		<dict>
+			<key>enabled</key>
+			<true/>
+			<key>keyword</key>
+			<string>tw</string>
+			<key>text</key>
+			<string>Search www.twitch.tv for '{query}'</string>
+			<key>url</key>
+			<string>https://www.twitch.tv/search?term={query}</string>
+		</dict>
+	</dict>
+	<key>onlyShowEnabledInPrefs</key>
+	<true/>
+</dict>
+</plist>

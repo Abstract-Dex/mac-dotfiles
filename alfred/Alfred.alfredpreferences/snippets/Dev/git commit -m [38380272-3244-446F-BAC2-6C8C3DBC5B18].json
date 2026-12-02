@@ -1,0 +1,9 @@
+{
+  "alfredsnippet": {
+    "snippet": "git commit -m \"{cursor}\"",
+    "dontautoexpand": false,
+    "uid": "38380272-3244-446F-BAC2-6C8C3DBC5B18",
+    "name": "git commit -m",
+    "keyword": "gcm"
+  }
+}

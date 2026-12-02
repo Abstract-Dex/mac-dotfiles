@@ -1,0 +1,9 @@
+{
+  "alfredsnippet": {
+    "snippet": "{isodate:dd MMM yyyy}",
+    "dontautoexpand": false,
+    "uid": "0AEE7DBA-895E-4E52-8154-C997777D67B0",
+    "name": "Date",
+    "keyword": "date"
+  }
+}

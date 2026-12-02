@@ -8,3 +8,7 @@
 
 # machine-local overrides are never tracked
 *.local
+
+# Alfred snippets containing personal email addresses (public repo)
+alfred/Alfred.alfredpreferences/snippets/**/*email*
+alfred/Alfred.alfredpreferences/snippets/**/*Email*
